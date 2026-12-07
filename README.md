@@ -12,6 +12,11 @@ ___
 
 # Credits
 
+## Technologies used
+- OOP
+- .NET
+
+
 __
 
 # Legal
